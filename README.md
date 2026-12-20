@@ -1,4 +1,6 @@
-# Christian de Andrade
+# KrDevs — Christian de Andrade
+
+![KrDevs](https://img.shields.io/badge/KrDevs-Backend_Java-0B1F3A?style=for-the-badge&labelColor=0B1F3A&color=2563EB)
 
 Backend Java Developer at NEES/UFAL, building REST APIs with Java 21, Spring Boot and PostgreSQL.
 
